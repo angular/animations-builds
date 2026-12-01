@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.0+sha-8be1b69
+ * @license Angular v22.4.0-next.0+sha-0e7ecf2
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -7,12 +7,12 @@
 import { sequence } from './_private_export-chunk.mjs';
 export { AUTO_STYLE, AnimationMetadataType, NoopAnimationPlayer, animate, animateChild, animation, group, keyframes, query, stagger, state, style, transition, trigger, useAnimation, AnimationGroupPlayer as ɵAnimationGroupPlayer, ɵPRE_STYLE } from './_private_export-chunk.mjs';
 import * as i0 from '@angular/core';
-import { inject, ANIMATION_MODULE_TYPE, ViewEncapsulation, ɵRuntimeError as _RuntimeError, DOCUMENT, Service, Inject, Injectable } from '@angular/core';
+import { inject, ANIMATION_MODULE_TYPE, ViewEncapsulation, ɵRuntimeError as _RuntimeError, RendererFactory2, DOCUMENT, Service, Inject, Injectable } from '@angular/core';
 
 class AnimationBuilder {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-8be1b69",
+    version: "22.4.0-next.0+sha-0e7ecf2",
     ngImport: i0,
     type: AnimationBuilder,
     deps: [],
@@ -20,7 +20,7 @@ class AnimationBuilder {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-8be1b69",
+    version: "22.4.0-next.0+sha-0e7ecf2",
     ngImport: i0,
     type: AnimationBuilder,
     factory: () => inject(BrowserAnimationBuilder)
@@ -28,7 +28,7 @@ class AnimationBuilder {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-8be1b69",
+  version: "22.4.0-next.0+sha-0e7ecf2",
   ngImport: i0,
   type: AnimationBuilder,
   decorators: [{
@@ -69,11 +69,11 @@ class BrowserAnimationBuilder extends AnimationBuilder {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-8be1b69",
+    version: "22.4.0-next.0+sha-0e7ecf2",
     ngImport: i0,
     type: BrowserAnimationBuilder,
     deps: [{
-      token: i0.RendererFactory2
+      token: RendererFactory2
     }, {
       token: DOCUMENT
     }],
@@ -81,7 +81,7 @@ class BrowserAnimationBuilder extends AnimationBuilder {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-8be1b69",
+    version: "22.4.0-next.0+sha-0e7ecf2",
     ngImport: i0,
     type: BrowserAnimationBuilder,
     providedIn: 'root'
@@ -89,7 +89,7 @@ class BrowserAnimationBuilder extends AnimationBuilder {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-8be1b69",
+  version: "22.4.0-next.0+sha-0e7ecf2",
   ngImport: i0,
   type: BrowserAnimationBuilder,
   decorators: [{
@@ -99,7 +99,7 @@ i0.ɵɵngDeclareClassMetadata({
     }]
   }],
   ctorParameters: () => [{
-    type: i0.RendererFactory2
+    type: RendererFactory2
   }, {
     type: Document,
     decorators: [{
