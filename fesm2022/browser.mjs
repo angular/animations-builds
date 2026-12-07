@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.3.2+sha-4279d81
+ * @license Angular v22.3.2+sha-6085c61
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -30,7 +30,7 @@ class NoopAnimationDriver {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2+sha-4279d81",
+    version: "22.3.2+sha-6085c61",
     ngImport: i0,
     type: NoopAnimationDriver,
     deps: [],
@@ -38,14 +38,14 @@ class NoopAnimationDriver {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.3.2+sha-4279d81",
+    version: "22.3.2+sha-6085c61",
     ngImport: i0,
     type: NoopAnimationDriver
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2+sha-4279d81",
+  version: "22.3.2+sha-6085c61",
   ngImport: i0,
   type: NoopAnimationDriver,
   decorators: [{
