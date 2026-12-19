@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.2+sha-4854ad4
+ * @license Angular v22.4.0-next.2+sha-e78f945
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -91,7 +91,7 @@ declare class BaseAnimationRenderer implements Renderer2 {
     delegate: Renderer2;
     engine: AnimationEngine;
     private _onDestroy?;
-    readonly ɵtype = _AnimationRendererType.Regular;
+    readonly ɵtype: _AnimationRendererType.Regular;
     constructor(namespaceId: string, delegate: Renderer2, engine: AnimationEngine, _onDestroy?: (() => void) | undefined);
     get data(): {
         [key: string]: any;
@@ -209,7 +209,7 @@ declare class WebAnimationsPlayer implements AnimationPlayer {
     currentSnapshot: _StyleDataMap;
     constructor(element: any, keyframes: Array<_StyleDataMap>, options: {
         [key: string]: string | number;
-    }, _specialStyles?: (SpecialCasedStyles | null) | undefined);
+    }, _specialStyles?: SpecialCasedStyles | null | undefined);
     private _onFinish;
     init(): void;
     private _buildPlayer;
