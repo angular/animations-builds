@@ -1,6 +1,6 @@
 {
   "name": "@angular/animations",
-  "version": "22.3.4+sha-58ad648",
+  "version": "22.3.4+sha-3db53e1",
   "description": "Angular - animations integration with web-animations",
   "author": "angular",
   "license": "MIT",
@@ -11,7 +11,7 @@
     "tslib": "^2.3.0"
   },
   "peerDependencies": {
-    "@angular/core": "22.3.4+sha-58ad648"
+    "@angular/core": "22.3.4+sha-3db53e1"
   },
   "repository": {
     "type": "git",
